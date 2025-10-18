@@ -1,0 +1,13 @@
+streamlit
+opencv-python
+deepface
+librosa
+sounddevice
+numpy
+joblib
+torch
+transformers
+speechbrain
+soundfile
+pandas
+openai
